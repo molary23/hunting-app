@@ -3,7 +3,6 @@ import Home from "./pages/Home";
 import Start from "./pages/Start";
 import Office from "./pages/Office";
 import Gym from "./pages/Gym";
-import Treasure from "./pages/Treasure";
 
 function App() {
   return (
@@ -19,7 +18,6 @@ function App() {
         <Route path="/start" element={<Start />} />
         <Route path="/office" element={<Office />} />
         <Route path="/gym" element={<Gym />} />
-        <Route path="/treasure" element={<Treasure />} />
       </Routes>
     </BrowserRouter>
   );

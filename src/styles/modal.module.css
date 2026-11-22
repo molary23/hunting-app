@@ -1,0 +1,112 @@
+.modalBg {
+  position: relative;
+  z-index: 10;
+}
+
+.modalBox {
+  background-color: rgba(0, 0, 0, 0.5);
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  overflow-y: auto;
+}
+
+.modalContent {
+  position: fixed;
+  inset: 0;
+  width: 45%;
+  height: 45%;
+  margin: auto;
+  background-color: white;
+  border-radius: 1rem;
+  z-index: 20;
+  padding: 2rem;
+}
+
+.modalBody {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  height: 100%;
+}
+
+.correctAnswer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.correctAnswer p {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.thumbsUp {
+  font-size: 12rem;
+}
+
+.modalControl {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.modalControl button {
+  padding: 0.5rem 1rem;
+  background-color: tomato;
+  color: white;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.riddleStart {
+  font-size: 2rem;
+  color: white;
+  font-weight: 400;
+  margin-top: 2rem;
+}
+.riddleAnswer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+input {
+  height: 2.5rem;
+  padding: 0.5rem;
+  border: 1px solid #5ea1ed;
+  width: 20rem;
+}
+
+input[type="submit"] {
+  background-color: #5ea1ed;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+label {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.answerBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  height: 100%;
+  background: blue;
+}
+.errorBox {
+  height: 2rem;
+}
+.error {
+  color: tomato;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
