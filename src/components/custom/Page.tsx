@@ -20,23 +20,27 @@ export default function Page(props: PageProps) {
     <>
       <section className="content-box">
         <div className="center-box">
-          <div className="riddle-body">
-            <h1>{h1}</h1>
-            <h2>{h2}</h2>
-            <div className="riddle__start">{riddle}</div>
-          </div>
-
-          <div className="answer-btn ">
-            <button className="info-btn" onClick={handleModal}>
-              Answer
-            </button>
-          </div>
-          <div className="start-box__links">
-            {show && (
-              <div className="start-box__proceed">
-                <Link to={"/" + nextPage}>Proceed</Link>
+          <div className="center-box__shadow">
+            <div className="center-box__content">
+              <div className="riddle-body">
+                <h1>{h1}</h1>
+                <h2>{h2}</h2>
+                <div className="riddle__start">{riddle}</div>
               </div>
-            )}
+
+              <div className="answer-btn">
+                <button className="info-btn" onClick={handleModal}>
+                  Answer
+                </button>
+              </div>
+              <div className="proceed-box__links">
+                {show && (
+                  <div className="start-box__proceed">
+                    <Link to={"/" + nextPage}>Proceed</Link>
+                  </div>
+                )}
+              </div>
+            </div>
           </div>
         </div>
       </section>
