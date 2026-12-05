@@ -7,6 +7,7 @@ const FIRST_CODE_ANSWER = import.meta.env.VITE_FIRST_CODE_ANSWER;
 const SECOND_RIDDLE_ANSWER = import.meta.env.VITE_SECOND_RIDDLE_ANSWER;
 const SECOND_CODE_ANSWER = import.meta.env.VITE_SECOND_CODE_ANSWER;
 const THIRD_RIDDLE_ANSWER = import.meta.env.VITE_THIRD_RIDDLE_ANSWER;
+const THIRD_CODE_ANSWER = import.meta.env.VITE_THIRD_CODE_ANSWER;
 
 export default function Modal(props: ModalProps) {
   const { caller, handleClose, handleShowLink, stage, handleNextStep } = props;
@@ -26,8 +27,9 @@ export default function Modal(props: ModalProps) {
       riddleAnswer = SECOND_RIDDLE_ANSWER;
       codeAnswer = SECOND_CODE_ANSWER;
       break;
-    case "gym":
+    case "laundry":
       riddleAnswer = THIRD_RIDDLE_ANSWER;
+      codeAnswer = THIRD_CODE_ANSWER;
       break;
     default:
       riddleAnswer = null;
@@ -36,7 +38,6 @@ export default function Modal(props: ModalProps) {
 
   const handleSubmitFirstStep = (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
-    console.log("object: ", answer, riddleAnswer);
     if (answer.trim().toLowerCase() === riddleAnswer) {
       setStep(2);
       handleNextStep(2);
@@ -51,8 +52,19 @@ export default function Modal(props: ModalProps) {
       setStep(4);
       handleNextStep(4);
       handleShowLink();
+      handleAuth();
     } else {
       setError("Incorrect code. Please try again.");
+    }
+  };
+
+  const handleAuth = () => {
+    if (caller === "start") {
+      window.sessionStorage.setItem("office", "true");
+    } else if (caller === "office") {
+      window.sessionStorage.setItem("laundry", "true");
+    } else if (caller === "laundry") {
+      window.sessionStorage.setItem("gym", "true");
     }
   };
 
@@ -81,7 +93,6 @@ export default function Modal(props: ModalProps) {
           <button
             className="info-btn"
             onClick={() => {
-              console.log("object");
               setStep(3);
               handleNextStep(3);
             }}

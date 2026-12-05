@@ -16,6 +16,7 @@ export default function Page(props: PageProps) {
     handleNextStep,
     nextPage,
   } = props;
+
   return (
     <>
       <section className="content-box">
@@ -25,7 +26,12 @@ export default function Page(props: PageProps) {
               <div className="riddle-body">
                 <h1>{h1}</h1>
                 <h2>{h2}</h2>
-                <div className="riddle__start">{riddle}</div>
+                <div
+                  className="riddle__start"
+                  dangerouslySetInnerHTML={{
+                    __html: ("<p>" + riddle + "</p>") as string,
+                  }}
+                />
               </div>
 
               <div className="answer-btn">
@@ -36,7 +42,13 @@ export default function Page(props: PageProps) {
               <div className="proceed-box__links">
                 {show && (
                   <div className="start-box__proceed">
-                    <Link to={"/" + nextPage}>Proceed</Link>
+                    <Link to={"/" + nextPage}>
+                      <img
+                        src="./arrow.png"
+                        alt="Proceed"
+                        className="proceed-arrow"
+                      />
+                    </Link>
                   </div>
                 )}
               </div>

@@ -2,6 +2,10 @@ import { useState, useCallback } from "react";
 
 import Page from "../components/custom/Page";
 
+import { getRiddle } from "../utils/functions";
+
+const riddle = getRiddle(import.meta.env.VITE_LAUNDRY_RIDDLE);
+
 export default function Office() {
   const [modal, setModal] = useState<boolean>(false);
   const [show, setShow] = useState<boolean>(false);
@@ -12,28 +16,16 @@ export default function Office() {
   const handleNextStep = useCallback((value: number) => setStep(value), []);
   const handleModal = useCallback(() => setModal(true), []);
 
-  const riddle = (
-    <p>
-      It isn't the morning's full brightness,
-      <br /> Nor the contrast of dark and of light;
-      <br /> It grades every tone in between them,
-      <br /> And edges a blade to bite.
-      <br /> It severs and slices and carves things, <br /> Yet it’s felt when
-      your wits are on cue-
-      <br /> So tell me this quality hidden,
-      <br /> Which cuts through the logic of you?
-    </p>
-  );
   return (
     <Page
-      h1="You are almost there!"
+      h1="Keep Going!"
       show={show}
       modal={modal}
       step={step}
       handleCloseModal={handleCloseModal}
       handleShowLink={handleShowLink}
       handleNextStep={handleNextStep}
-      nextPage="gym"
+      nextPage="laundry"
       caller="office"
       handleModal={handleModal}
       riddle={riddle}

@@ -14,9 +14,11 @@ export default function Home() {
                 uncover the secrets of the hunt.
               </p>
               <p>Click on the links below to start your journey!</p>
-              <Link to="/start">
-                <span className="start-box__links">Start</span>
-              </Link>
+              <div className="start-link">
+                <Link to="/start">
+                  <span className="start-box__links">Start</span>
+                </Link>
+              </div>
             </div>
           </div>
         </div>

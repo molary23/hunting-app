@@ -1,5 +1,8 @@
 import { useState, useCallback } from "react";
 import Page from "../components/custom/Page";
+import { getRiddle } from "../utils/functions";
+
+const riddle = getRiddle(import.meta.env.VITE_OFFICE_RIDDLE);
 
 export default function Start() {
   const [modal, setModal] = useState<boolean>(false);
@@ -10,24 +13,9 @@ export default function Start() {
   const handleShowLink = useCallback(() => setShow(true), []);
   const handleNextStep = useCallback((value: number) => setStep(value), []);
   const handleModal = useCallback(() => setModal(true), []);
-
-  const riddle = (
-    <p>
-      Subtract the hours of slumber deep, <br />
-      When mortal eyes are closed in sleep,
-      <br />
-      Tell me now, where doth he stand,
-      <br />
-      With the greater part of the day's command?
-      <br />
-      To what four walls is his labor tied,
-      <br />
-      Where most of his waking hours abide?
-    </p>
-  );
   return (
     <Page
-      h1="You are almost there!"
+      h1="Let's Get Started!"
       show={show}
       modal={modal}
       step={step}

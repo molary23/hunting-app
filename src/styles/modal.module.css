@@ -14,8 +14,8 @@
 .modalContent {
   position: fixed;
   inset: 0;
-  width: 50%;
-  height: 50%;
+  width: 90%;
+  height: 70%;
   margin: auto;
   background-color: white;
   border-radius: 1rem;
@@ -104,4 +104,8 @@ label {
   color: tomato;
   font-size: 1.2rem;
   font-weight: bold;
+}
+
+.thumbsUp {
+  font-size: 8rem;
 }

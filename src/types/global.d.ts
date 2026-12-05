@@ -1,5 +1,3 @@
-import type { ReactElement } from "react";
-
 export {};
 
 declare global {
@@ -36,7 +34,7 @@ declare global {
   type PageProps = {
     h1: string;
     h2?: string;
-    riddle: ReactElement;
+    riddle: React.ReactNode;
     handleModal: () => void;
     show: boolean;
     modal: boolean;

@@ -14,7 +14,7 @@ a {
   color: inherit;
 }
 .content-box {
-  height: 100vh;
+  height: 100%;
   background-image: url("../assets/treasure.jpg");
   background-position: center;
   background-attachment: fixed;
@@ -38,42 +38,17 @@ a {
 }
 
 .start-box h1 {
-  font-size: 5rem;
+  font-size: 4vh;
   font-weight: 700;
 }
 
 .start-box p {
-  font-size: 3rem;
+  font-size: 2.5vh;
   font-weight: 400;
 }
-.start-box__links {
-  height: 4rem;
-  width: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 700;
-  font-size: 2rem;
-  border: 2px solid white;
-  border-radius: 40px;
-  margin-top: 5rem;
-  cursor: pointer;
-}
-.proceed-box__links {
-  height: 4.5rem;
-}
+
 .start-box__proceed {
-  gap: 2rem;
   margin: 2rem auto 0;
-  border: 2px solid white;
-  border-radius: 2.5rem;
-  height: 4rem;
-  font-size: 2.5rem;
-  color: white;
-  width: 20rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 .riddle-body {
@@ -85,14 +60,15 @@ a {
   text-shadow: 0 2px #1a1a1a;
 }
 .riddle-body h1 {
-  font-size: 5rem;
+  font-size: 4vh;
 }
 
 .riddle-body h2 {
-  font-size: 3.5rem;
+  font-size: 3vh;
 }
 .riddle-body p {
-  font-size: 2.5rem;
+  margin-top: 1.5rem;
+  font-size: clamp(1.25rem, 2.2vh, 2.5rem);
 }
 
 .info-btn {
@@ -129,9 +105,31 @@ a {
 }
 
 .gym-content div {
+  width: 95%;
+  margin: auto;
   text-align: center;
-  font-size: 2rem;
+  font-size: 2vh;
 }
 .thumbsUp {
-  font-size: 12rem !important;
+  font-size: 10rem !important;
+}
+
+.proceed-arrow {
+  width: 250px;
+  transform: rotateY(180deg);
+  height: auto;
+}
+
+.proceed-box__links {
+  height: 200px;
+}
+
+.start-link {
+  margin-top: 2rem;
+}
+
+.start-box__links {
+  border: 2px solid white;
+  padding: 0.5rem 1rem;
+  border-radius: 40px;
 }
