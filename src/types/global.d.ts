@@ -15,7 +15,8 @@ declare global {
     type?: string;
     placeholder: string;
     handleChange: (e: React.ChangeEvent<HTMLInputElement>) => void;
-    value: str;
+    value: string;
+    id: string;
   };
   type ButtonBoxProps = {
     type?: string;
@@ -29,6 +30,7 @@ declare global {
     value: string;
     placeholder: string;
     label: string;
+    inputId: string;
   };
 
   type PageProps = {

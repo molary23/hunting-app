@@ -38,7 +38,7 @@ export default function Modal(props: ModalProps) {
 
   const handleSubmitFirstStep = (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (answer.trim().toLowerCase() === riddleAnswer) {
+    if (answer.trim().toLowerCase() === riddleAnswer.toLowerCase()) {
       setStep(2);
       handleNextStep(2);
     } else {
@@ -79,6 +79,7 @@ export default function Modal(props: ModalProps) {
         value={answer}
         placeholder="Enter your answer here"
         label="Your Answer to the Riddle:"
+        inputId="answerInput"
       />
     ),
     2: (
@@ -112,6 +113,7 @@ export default function Modal(props: ModalProps) {
         value={code}
         placeholder="Enter the code here"
         label="Enter the code here:"
+        inputId="codeInput"
       />
     ),
     4: (
