@@ -4,8 +4,10 @@
   box-sizing: border-box;
 }
 html,
-body {
-  font-family: cursive;
+body,
+button {
+  font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
   font-weight: 600;
   font-style: normal;
 }
@@ -132,4 +134,7 @@ a {
   border: 2px solid white;
   padding: 0.5rem 1rem;
   border-radius: 40px;
+  display: block;
+  text-align: center;
+  width: 50%;
 }
