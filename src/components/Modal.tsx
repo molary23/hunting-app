@@ -48,7 +48,7 @@ export default function Modal(props: ModalProps) {
 
   const handleSubmitSecondStep = (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (code.trim().toLowerCase() === codeAnswer) {
+    if (code.trim().toLowerCase() === codeAnswer.toLowerCase()) {
       setStep(4);
       handleNextStep(4);
       handleShowLink();
